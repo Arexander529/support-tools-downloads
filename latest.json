@@ -2,15 +2,15 @@
   "files": {
     "linux": {
       "name": "support-tools-linux.zip",
-      "sha256": "eab0d24208614136586156aacea07a320b63a1f3d2fe8e943d065af6e7791b8e",
+      "sha256": "06c3781b553669d4254503486595bf45b33ce20b44fc187da96d6f3943fc7ac0",
       "url": "https://raw.githubusercontent.com/Arexander529/support-tools-downloads/main/support-tools-linux.zip"
     },
     "windows": {
       "name": "support-tools-windows.zip",
-      "sha256": "23b967427556d6b81625a94da723462dc03a42d251fca1101f2110cd6ab02071",
+      "sha256": "a1ca4c9f0e0a75a0a687048e6b48f2d3471a3f81cab8b8e94dfce7ebf4f53341",
       "url": "https://raw.githubusercontent.com/Arexander529/support-tools-downloads/main/support-tools-windows.zip"
     }
   },
-  "published_at": "2026-12-01T20:02:31Z",
-  "version": "1d4874ad1a8cf320e951b553e4fc87558938088f"
+  "published_at": "2026-12-01T20:22:14Z",
+  "version": "04ee75cac37b784f29aa9390d24f4b32c531309e"
 }
